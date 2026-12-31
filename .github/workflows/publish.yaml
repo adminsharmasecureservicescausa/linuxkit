@@ -1,11 +1,6 @@
 # publish changes that are merged to master
 name: Packages Push
-on:
-  workflow_run:
-    workflows: [LinuxKit CI]
-    types: [completed]
-    branches: [master, main]
-
+on: workflow_dispatch
 jobs:
   packages:
     env:
